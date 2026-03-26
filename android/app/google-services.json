@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "422803144872",
+    "project_id": "moneytracking-774cd",
+    "storage_bucket": "moneytracking-774cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422803144872:android:c0da52f840b9dc9f49029d",
+        "android_client_info": {
+          "package_name": "com.example.basic_content_display_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpCIFv-jf-tRbMz7Pc4w4LWE2bke_Aves"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422803144872:android:8e9c5fa66a1e615049029d",
+        "android_client_info": {
+          "package_name": "com.example.rental_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpCIFv-jf-tRbMz7Pc4w4LWE2bke_Aves"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
